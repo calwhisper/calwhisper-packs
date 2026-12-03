@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "us-chain-menus",
+      "name": "US restaurant chain menus (MenuStat 2018 plus 2023 chain figures)",
+      "version": 2,
+      "size": 1849677,
+      "sha256": "9d7f17201b007f36d32ef3e6742db12a5aaf74d7dfbd7d591464174b3329f18c",
+      "url": "https://raw.githubusercontent.com/calwhisper/calwhisper-packs/main/us-chain-menus-v2.json",
+      "minApp": 80,
+      "license": "MenuStat 2018 CC0 1.0; chain figures MIT (notice inside the file)",
+      "source": "MenuStat doi:10.7910/DVN/K4NYTR; github.com/captn3m0/restaurant-nutrition-data"
+    },
+    {
+      "id": "us-chain-menus-2022",
+      "name": "MenuStat 2022 annual data (add-on)",
+      "version": 1,
+      "size": 1651145,
+      "sha256": "080883c0009051b2e6bbd78b6a6b80b553cd116a7444f6d43cc69765ec614bc8",
+      "url": "https://raw.githubusercontent.com/calwhisper/calwhisper-packs/main/us-chain-menus-2022-v1.json",
+      "minApp": 80,
+      "license": "No licence stated by menustat.org for the 2022 file; permission requested",
+      "source": "MenuStat 2022 annual data, menustat.org"
+    }
+  ]
+}
