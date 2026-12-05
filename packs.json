@@ -22,6 +22,17 @@
       "minApp": 80,
       "license": "No licence stated by menustat.org for the 2022 file; permission requested",
       "source": "MenuStat 2022 annual data, menustat.org"
+    },
+    {
+      "id": "us-barcodes",
+      "name": "US packaged food barcodes (USDA FoodData Central Branded Foods, 2024-10-31)",
+      "version": 1,
+      "size": 6023584,
+      "sha256": "2c228f6da92ff2c16938019873f4a90fae5d781efacded4926135a5a09129d1f",
+      "url": "https://raw.githubusercontent.com/calwhisper/calwhisper-packs/main/us-barcodes.json.gz",
+      "minApp": 135,
+      "license": "USDA FoodData Central Branded Foods, public domain (CC0 1.0)",
+      "source": "USDA FoodData Central Branded Foods, downloaded 2024-10-31"
     }
   ]
 }
